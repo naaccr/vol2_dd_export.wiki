@@ -20,7 +20,7 @@ Click on the "vol2_dd_export" link above, then click "Download ZIP" in the botto
 If you have git installed on your system, you can clone the repository by issuing the command:
 `git clone https://github.com/naaccr/vol2_dd_export.git`
 
-If you have downloaded the script as a zip file, extract it to the location of your choice.
+**If you have downloaded the script as a zip file, extract it to the location of your choice.**
 
 ## Using vol2_dd_export
 
