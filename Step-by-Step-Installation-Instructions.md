@@ -30,7 +30,9 @@ To use the script with a GUI, double-click on Vol2CustomDD.py. The Items File sh
 
 ### From the Command Line
 
-To use the script from the command line, open a terminal or command prompt and navigate to the folder where the script is located. Navigate into the Vol2 folder and, for Windows, type:
+To use the script from the command line, open a terminal or command prompt and navigate to the folder where the script is located and then into the Vol2 folder.
+
+For Windows, type:
 
 `Vol2DDExport.py ..\example_items.csv`
 
