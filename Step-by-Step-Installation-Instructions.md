@@ -24,10 +24,17 @@ If you have downloaded the script as a zip file, extract it to the location of y
 
 ## Using vol2_dd_export
 
-The script needs only Python and a comma-separated list of files to run. An example list has been provided for you in the file example_items.csv. To use the script, open a terminal or command prompt, navigate to the folder where the script is located, and type:
+The script needs only Python and a comma-separated list of files to run. An example list has been provided for you in the file example_items.csv. To use the script, open a terminal or command prompt and navigate to the folder where the script is located. For Windows, type:
 
-`python Vol2DDExport.py example_items.csv`
+`Vol2DDExport.py example_items.csv`
+
+On Mac OS or Linux, you will need to make the script executable and run it like this:
+
+`chomd +x Vol2DDExport.py`
+
+`./Vol2DDExport.py example_items.csv`
 
 For more information about how to use the script, see the README.md file or type:
 
-`python Vol2DDExport.py -h`
+Windows: `Vol2DDExport.py -h`
+Mac OS/Linux: `./Vol2DDExport.py -h`
