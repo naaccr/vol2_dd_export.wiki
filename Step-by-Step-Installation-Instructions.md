@@ -2,7 +2,7 @@
 
 To use the vol2_dd_export script, you will need to install the runtime environment for a programming language called Python. To download Python, visit [http://www.python.org/getit/](http://www.python.org/getit/). Download the appropriate installer for your operating system (Windows/Mac OS/Linux) of Python 3 (versions starting with 3, as opposed to 2). Do not download an alpha or beta version as these may be unstable.
 
-Once you have downloaded the installer, open it. The installation process will vary depending upon your operating system. However, you should, at some point during the installation, have the option to "Add python.exe to Path" or "Add python to $PATH." Make sure to select or install this option.
+Once you have downloaded the installer, open it. The installation process will vary depending upon your operating system. However, you should, at some point during the installation, have the option to "Add python.exe to Path" (Windows) or "Add python to $PATH" (Mac OS/Linux). Make sure to select or install this option.
 
 When the installation is complete, you will need to download the vol2_dd_export script.
 
