@@ -37,4 +37,5 @@ On Mac OS or Linux, you will need to make the script executable and run it like 
 For more information about how to use the script, see the README.md file or type:
 
 Windows: `Vol2DDExport.py -h`
+
 Mac OS/Linux: `./Vol2DDExport.py -h`
