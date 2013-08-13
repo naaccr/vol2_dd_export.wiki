@@ -26,7 +26,7 @@ The script needs only Python and a comma-separated list of files to run. An exam
 
 ### With a GUI
 
-To use the script with a GUI, double-click on Vol2CustomDD.py.
+To use the script with a GUI, double-click on Vol2CustomDD.py. The Items File should be a CSV file containing a comma-separated list of item numbers that you wish to be in your custom Data Dictionary. The output file is the HTML file that the tool will generate. It can be opened with any internet browser.
 
 ### From the Command Line
 
