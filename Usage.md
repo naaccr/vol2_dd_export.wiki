@@ -26,8 +26,6 @@ _Coming soon._
 
 Right-click on Vol2CustomDD.py and choose Open With... Click the Custom Command Line tab and type `python3`. Click OK. From this point forward, you can right-click on a .py file and choose Open With > python3.
 
-For more information on usage, see the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
-
 ### From the Command Line
 
 To use the script from the command line, open a terminal or command prompt and navigate to the folder where the script is located and then into the Vol2 folder.
