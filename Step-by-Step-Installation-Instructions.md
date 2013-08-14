@@ -30,7 +30,7 @@ In Windows or Mac OS, double-click on Vol2CustomDD.py.
 
 In Linux, right-click on Vol2CustomDD.py and choose Open With... Click the Custom Command Line tab and type `python`. Click OK. If nothing happens, you may have Python 2 as your default `python` instead of Python 3. To work around this temporarily, right-click on Vol2CustomDD.py and chose Open With... Click the Custom Command Line tab and type `python3`. Click OK.
 
-For more information on usage, see the Usage page.
+For more information on usage, see the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
 
 ### From the Command Line
 
@@ -50,8 +50,4 @@ If your default `python` is Python 3.0 or greater:
 
 Otherwise, replace `python` with `python3`.
 
-For more information about how to use the script, see the README.md file or type:
-
-Windows: `Vol2DDExport.py -h`
-
-Mac OS/Linux: `python Vol2DDExport.py -h`
+For more information about how to use the script, see the README.md file or the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
