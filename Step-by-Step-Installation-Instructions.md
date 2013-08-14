@@ -53,3 +53,5 @@ Most new versions of Windows, Mac OS, and Linux come with archiving (zip/unzip) 
 ## Usage
 
 For usage information, see the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
+
+If you have questions about the content or usage of this script, please contact [info@naaccr.org](mailto:info@naaccr.org).
