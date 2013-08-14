@@ -49,37 +49,3 @@ If you have git installed on your system, you can clone the repository by issuin
 #### Windows / Mac OS / Linux
 
 Most new versions of Windows, Mac OS, and Linux come with archiving (zip/unzip) software built-in. When you double-click on the file, it will open in a new window in the archiving software. **Windows/Linux:** At the top of that window, click "Extract" and then "Extract All." Choose the location to extract the files to and click Finish. **Mac OS:** The extraction will happen automatically in the same location as the original zip file. **All:** If a new window did not open with the extracted files, navigate to the place where you extracted them and continue to the section below titled **Using vol2_dd_export**.
-
-## Using vol2_dd_export
-
-The script needs only Python and a comma-separated list of item numbers to run. An example list has been provided for you in the file example_items.csv but you should create your own comma-separated list of item numbers to generate your custom Data Dictionary. The script can either be used with a user interface or from the command line.
-
-### With a User Interface
-
-#### Windows
-
-Double-click on Vol2CustomDD.py.
-
-#### Mac OS
-
-_Coming soon._
-
-#### Linux
-
-Right-click on Vol2CustomDD.py and choose Open With... Click the Custom Command Line tab and type `python3`. Click OK. From this point forward, you can right-click on a .py file and choose Open With > python3.
-
-For more information on usage, see the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
-
-### From the Command Line
-
-To use the script from the command line, open a terminal or command prompt and navigate to the folder where the script is located and then into the Vol2 folder.
-
-#### Windows
-
-`Vol2DDExport.py ..\example_items.csv`
-
-#### Mac OS / Linux
-
-`python3 Vol2DDExport.py ../example_items.csv`
-
-For more information about how to use the script, see the README.md file or the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
