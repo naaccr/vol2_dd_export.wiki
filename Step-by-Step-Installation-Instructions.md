@@ -26,7 +26,11 @@ The script needs only Python and a comma-separated list of files to run. An exam
 
 ### With a GUI
 
-To use the script with a GUI, double-click on Vol2CustomDD.py. The Items File should be a CSV file containing a comma-separated list of item numbers that you wish to be in your custom Data Dictionary. The output file is the HTML file that the tool will generate that can be opened with any internet browser.
+In Windows or Mac OS, double-click on Vol2CustomDD.py.
+
+In Linux, right-click on Vol2CustomDD.py and choose Open With... Click the Custom Command Line tab and type `python`. Click OK. If nothing happens, you may have Python 2 as your default `python` instead of Python 3. To work around this temporarily, right-click on Vol2CustomDD.py and chose Open With... Click the Custom Command Line tab and type `python3`. Click OK.
+
+For more information on usage, see the Usage page.
 
 ### From the Command Line
 
@@ -36,16 +40,18 @@ For Windows, type:
 
 `Vol2DDExport.py ..\example_items.csv`
 
-On Mac OS or Linux, you will need to make the script executable:
+On Mac OS or Linux, how you run it depends on which version of python is provided by the `python` command. You can check this at the command line with:
 
-`chomd +x Vol2DDExport.py`
+`python --version`
 
-and run it:
+If your default `python` is Python 3.0 or greater:
 
-`./Vol2DDExport.py ../example_items.csv`
+`python Vol2DDExport.py ../example_items.csv`
+
+Otherwise, replace `python` with `python3`.
 
 For more information about how to use the script, see the README.md file or type:
 
 Windows: `Vol2DDExport.py -h`
 
-Mac OS/Linux: `./Vol2DDExport.py -h`
+Mac OS/Linux: `python Vol2DDExport.py -h`
