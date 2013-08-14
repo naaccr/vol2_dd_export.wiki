@@ -12,6 +12,8 @@ The user interface has three fields:
 
 3. Chapter X URL - This field is hidden by default and is available by clicking the Advanced button. It is usually unnecessary to change the contents of this field unless told to do so by NAACCR staff.
 
+Once you've generated the document using the "Generate" button, the output HTML file can be found where you chose to save it using the Output File field (the default is the same folder as the script).
+
 To run:
 
 #### Windows
