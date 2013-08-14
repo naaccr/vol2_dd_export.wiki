@@ -48,4 +48,8 @@ If you have git installed on your system, you can clone the repository by issuin
 
 #### Windows / Mac OS / Linux
 
-Most new versions of Windows, Mac OS, and Linux come with archiving (zip/unzip) software built-in. When you double-click on the file, it will open in a new window in the archiving software. **Windows/Linux:** At the top of that window, click "Extract" and then "Extract All." Choose the location to extract the files to and click Finish. **Mac OS:** The extraction will happen automatically in the same location as the original zip file. **All:** If a new window did not open with the extracted files, navigate to the place where you extracted them and continue to the section below titled **Using vol2_dd_export**.
+Most new versions of Windows, Mac OS, and Linux come with archiving (zip/unzip) software built-in. When you double-click on the file, it will open in a new window in the archiving software. **Windows/Linux:** At the top of that window, click "Extract" and then "Extract All." Choose the location to extract the files to and click Finish. **Mac OS:** The extraction will happen automatically in the same location as the original zip file. **All:** If a new window did not open with the extracted files, navigate to the place where you extracted them.
+
+## Usage
+
+For usage information, see the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
