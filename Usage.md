@@ -38,4 +38,4 @@ To use the script from the command line, open a terminal or command prompt and n
 
 `python3 Vol2DDExport.py ../example_items.csv`
 
-For more information about how to use the script, see the README.md file or the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
+If you have questions about the content or usage of this script, please contact [info@naaccr.org](mailto:info@naaccr.org).
