@@ -50,7 +50,7 @@ If you have git installed on your system, you can clone the repository by issuin
 
 1. Most new versions of Windows, Mac OS, and Linux come with archiving (zip/unzip) software built-in. When you double-click on the file, it will open in a new window in the archiving software (in Windows, this will look like a regular Explorer window).
 
-2. **Windows 7:** At the top of that window, click "Extract" and then "Extract All Files." **Windows Vista:" At the top of that window, click "Extract All Files." **Windows 7/Vista:" Choose the location to extract the files to and click Extract. **Mac OS:** The extraction will happen automatically in the same location as the original zip file.
+2. **Windows 7:** At the top of that window, click "Extract" and then "Extract All Files." **Windows Vista:** At the top of that window, click "Extract All Files." **Windows 7/Vista:** Choose the location to extract the files to and click Extract. **Mac OS:** The extraction will happen automatically in the same location as the original zip file.
 
 3. If a new window did not open containing the extracted files, navigate to the place where you extracted them. To continue, see the section below titled **Usage**.
 
