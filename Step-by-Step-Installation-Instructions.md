@@ -2,9 +2,9 @@
 
 ### Windows
 
-To download Python, visit [http://www.python.org/getit/](http://www.python.org/getit/) **in a new window**. Download Python 3.x.x Windows (x86/x86-64) MSI Installer. If you do  not know if your machine is 32-bit (x86) or 64-bit (x86-64), the x86 version will work fine on both. Do not download an alpha or beta version as these may be unstable.
+To download Python, visit [http://www.python.org/getit/](http://www.python.org/getit/) **in a new window**. Download the Python 3.x.x Windows (x86/x86-64) MSI Installer. If you do  not know if your machine is 32-bit (x86) or 64-bit (x86-64), the 32-bit (x86) version will work fine for both. Do not download an alpha or beta version as these may be unstable.
 
-Once you have downloaded the installer, open it and install it, **making sure to select the option to "Add python.exe to Path"** by clicking the red X next to it and choosing "Will be installed on local hard drive."
+Once you have downloaded the installer, open it. Leave the installation location as the default but **make sure to select the option to "Add python.exe to Path"** by clicking the red X next to it and choosing "Will be installed on local hard drive."
 
 When the installation is complete, see the section below called **Getting vol2_dd_export**.
 
@@ -12,7 +12,7 @@ When the installation is complete, see the section below called **Getting vol2_d
 
 To download Python, visit [http://www.python.org/getit/](http://www.python.org/getit/) **in a new window**. Download Python 3.x.x Mac OS X (architecture) Installer (version). Select the appropriate installer based on your version of Mac OS. Do not download an alpha or beta version as these may be unstable.
 
-Once you have downloaded the installer, open it and install it, **making sure to select the option for "Shell Profile Updater."**
+Once you have downloaded the installer, open it. Leave the installation location as the default but **make sure to select the option for "Shell Profile Updater."**
 
 When the installation is complete, see the section below called **Getting vol2_dd_export**.
 
@@ -38,7 +38,7 @@ There are three ways to get the vol2_dd_export script:
 Visit http://www.naaccr.org/StandardsandRegistryOperations/VolumeII.aspx which contains a link to a zipped version of the script and all associated files. Once it has been downloaded, see the section below called **Extracting**.
 
 2. Download from Github<br />
-Right-click on the link "vol2_dd_export" at the top of this page and choose "Open in New Tab" or "Open in New Window" and then click "Download ZIP" in the bottom-right of that page. Once it has been downloaded, see the section below called **Extracting**.
+Right-click on the link "vol2_dd_export" at the top of this page and choose "Open in New Tab" or "Open in New Window" and then, in the bottom-right of that page, click "Download ZIP". Once it has been downloaded, see the section below called **Extracting**.
 
 3. Clone the Github Repository (ADVANCED)<br />
 If you have git installed on your system, you can clone the repository by issuing the command (in a terminal or command prompt):
@@ -48,14 +48,16 @@ If you have git installed on your system, you can clone the repository by issuin
 
 #### Windows / Mac OS / Linux
 
-1. Most new versions of Windows, Mac OS, and Linux come with archiving (zip/unzip) software built-in. When you double-click on the file, it will open in a new window in the archiving software. 
+1. Most new versions of Windows, Mac OS, and Linux come with archiving (zip/unzip) software built-in. When you double-click on the file, it will open in a new window in the archiving software (in Windows, this will look like a regular Explorer window).
 
-2. **Windows/Linux:** At the top of that window, click "Extract" and then "Extract All." Choose the location to extract the files to and click Finish. **Mac OS:** The extraction will happen automatically in the same location as the original zip file. 
+2. **Windows 7:** At the top of that window, click "Extract" and then "Extract All Files." **Windows Vista:" At the top of that window, click "Extract All Files." **Windows 7/Vista:" Choose the location to extract the files to and click Extract. **Mac OS:** The extraction will happen automatically in the same location as the original zip file.
 
-3. If a new window did not open with the extracted files, navigate to the place where you extracted them. For more information on usage, see the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
+3. If a new window did not open containing the extracted files, navigate to the place where you extracted them. To continue, see the section below titled **Usage**.
 
 ## Usage
 
-For usage information, see the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
+To run the script with a user interface, double-click on Vol2CustomDD.py (the .py may or may not be visible). To run with the command line, see the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
+
+For more information about the tool and how to use it, see the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
 
 If you have questions about the content or usage of this script, please contact [info@naaccr.org](mailto:info@naaccr.org).
