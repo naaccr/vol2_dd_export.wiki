@@ -1,8 +1,23 @@
 ## Using vol2_dd_export
 
 The script needs only Python and a comma-separated list of item numbers to run. An example list has been provided for you in the file example_items.csv but you should create your own comma-separated list of item numbers to generate your custom Data Dictionary. The script can either be used with a user interface or from the command line.
+To run:
 
-### With a User Interface
+### Running with a User Interface
+
+#### Windows
+
+Double-click on Vol2CustomDD.py.
+
+#### Mac OS
+
+In Finder, open Applications > Python 3.x (the version you installed) > Python Launcher. A preferences window should open. If not, go to Python Launcher > Preferences... Change the drop-down at the top of the preferences window to Python Document. Set the Interpreter to /usr/local/bin/python3 and check the box for "Allow override with #! in script." Now change the drop-down at the top of the window to Python GUI Script and set the Interpreter to /usr/local/bin/pythonw3. Check the box for "Allow override with #! in script." Close the Preferences window _and then_ Quit Python Launcher.
+
+If the folder with the newly-downloaded vol2_dd_export is not open in Finder, open it. Right-click on Vol2CustomDD and chose Open With... > Python Launcher.
+
+#### Linux
+
+Right-click on Vol2CustomDD.py and choose Open With... Click the Custom Command Line tab and type `python3`. Click OK. From this point forward, you can right-click on a .py file and choose Open With > python3.
 
 The user interface has three fields:
 
@@ -14,21 +29,7 @@ The user interface has three fields:
 
 Once you've generated the document using the "Generate" button, the output HTML file can be found where you chose to save it using the Output File field (the default is the same folder as the script).
 
-To run:
-
-#### Windows
-
-Double-click on Vol2CustomDD.py.
-
-#### Mac OS
-
-_Coming soon._
-
-#### Linux
-
-Right-click on Vol2CustomDD.py and choose Open With... Click the Custom Command Line tab and type `python3`. Click OK. From this point forward, you can right-click on a .py file and choose Open With > python3.
-
-### From the Command Line
+## Running From the Command Line
 
 To use the script from the command line, open a terminal or command prompt and navigate to the folder where the script is located and then into the Vol2 folder.
 
@@ -38,6 +39,5 @@ To use the script from the command line, open a terminal or command prompt and n
 
 #### Mac OS / Linux
 
-`python3 Vol2DDExport.py ../example_items.csv`
-
+`python3 Vol2DDExport.py ../example_items.csv`### With a User Interface
 If you have questions about the content or usage of this script, please contact [info@naaccr.org](mailto:info@naaccr.org).
