@@ -33,11 +33,11 @@ Once you've generated the document using the "Generate" button, the output HTML 
 
 To use the script from the command line, open a terminal or command prompt and navigate to the folder where the script is located and then into the Vol2 folder.
 
-#### Windows
+### Windows
 
 `Vol2DDExport.py ..\example_items.csv`
 
-#### Mac OS / Linux
+### Mac OS / Linux
 
 `python3 Vol2DDExport.py ../example_items.csv`### With a User Interface
 If you have questions about the content or usage of this script, please contact [info@naaccr.org](mailto:info@naaccr.org).
