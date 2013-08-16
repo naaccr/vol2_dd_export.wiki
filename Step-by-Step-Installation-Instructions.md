@@ -52,11 +52,9 @@ If you have git installed on your system, you can clone the repository by issuin
 
 2. **Windows 7:** At the top of that window, click "Extract" and then "Extract All Files." **Windows Vista:** At the top of that window, click "Extract All Files." **Windows 7/Vista:** Choose the location to extract the files to and click Extract. **Mac OS:** The extraction will happen automatically in the same location as the original zip file.
 
-3. If a new window did not open containing the extracted files, navigate to the place where you extracted them. To continue, see the section below titled **Usage**.
+3. If a new window did not open containing the extracted files, navigate to the place where you extracted them. To continue, see the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
 
 ## Usage
-
-To run the script with a user interface, double-click on Vol2CustomDD.py (the .py may or may not be visible). To run with the command line, see the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
 
 For more information about the tool and how to use it, see the [Usage](https://github.com/naaccr/vol2_dd_export/wiki/Usage) page.
 
