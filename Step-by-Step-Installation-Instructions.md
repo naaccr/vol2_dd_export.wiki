@@ -6,6 +6,8 @@ To download Python, visit [http://www.python.org/getit/](http://www.python.org/g
 
 Once you have downloaded the installer, open it. Leave the installation location as the default but **make sure to select the option to "Add python.exe to Path"** by clicking the red X next to it and choosing "Will be installed on local hard drive."
 
+![Add python.exe to Path](http://www.naaccr.org/Portals/0/images/Python_Add_to_Path.JPG)
+
 When the installation is complete, see the section below called **Getting vol2_dd_export**.
 
 ### Mac OS
