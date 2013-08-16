@@ -12,7 +12,7 @@ When the installation is complete, see the section below called **Getting vol2_d
 
 To download Python, visit [http://www.python.org/getit/](http://www.python.org/getit/) **in a new window**. Download Python 3.x.x Mac OS X (architecture) Installer (version). Select the appropriate installer based on your version of Mac OS. Do not download an alpha or beta version as these may be unstable.
 
-Once you have downloaded the installer, open it. Leave the installation location as the default but **make sure to select the option for "Shell Profile Updater."**
+Once you have downloaded the installer, click on the .dmg file to open it. This will open a folder in Finder. In that folder, double-click on Python.mpkg to launch the installer. During the installation, leave all settings as their defaults except when you come to the "Installation Type" page. On this page, click the "Customize" button and select the option for "Shell Profile Updater" and then click install.
 
 When the installation is complete, see the section below called **Getting vol2_dd_export**.
 
