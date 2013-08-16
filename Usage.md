@@ -39,5 +39,6 @@ To use the script from the command line, open a terminal or command prompt and n
 
 ### Mac OS / Linux
 
-`python3 Vol2DDExport.py ../example_items.csv`### With a User Interface
+`python3 Vol2DDExport.py ../example_items.csv`
+
 If you have questions about the content or usage of this script, please contact [info@naaccr.org](mailto:info@naaccr.org).
