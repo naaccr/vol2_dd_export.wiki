@@ -37,7 +37,7 @@ This may require elevated privileges using `sudo`. When the installation is comp
 There are three ways to get the vol2_dd_export script:
 
 1. Download from the NAACCR Website<br />
-Visit http://www.naaccr.org/StandardsandRegistryOperations/VolumeII.aspx which contains a link to a zipped version of the script and all associated files. Once it has been downloaded, see the section below called **Extracting**.
+Visit https://www.naaccr.org/data-standards-data-dictionary/ which contains a link to a zipped version of the script and all associated files. Once it has been downloaded, see the section below called **Extracting**.
 
 2. Download from Github<br />
 Right-click on the link "vol2_dd_export" at the top of this page and choose "Open in New Tab" or "Open in New Window." In that window, click "x Release(s)" in the bar at the top ![GitHub Top Bar - Releases](http://www.naaccr.org/Portals/0/images/GitHub_Releases.jpg)
